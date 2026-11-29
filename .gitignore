@@ -1,0 +1,36 @@
+# Environment variables (NEVER commit these)
+.env
+.env.*
+!.env.example
+*.env
+frontend/.env
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/node_modules/
+
+# Local vector data and uploaded user material
+chroma_db/
+backend/chroma_db/
+backend/uploads/
+uploads/
+
+# Misc
+.DS_Store
+*.log
+.archify/
+graphify-out/

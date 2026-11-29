@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or cite it in your work, please cite it using the metadata below."
+authors:
+  - family-names: "Mudhiraj"
+    given-names: "Nagaraju"
+    affiliation: "KLH University, Hyderabad"
+  - family-names: "Kumar"
+    given-names: "Aniket"
+title: "GapFinder AI: A Diagnostic Study Companion Powered by PostgreSQL pgvector and Grounded Gemini RAG"
+version: 1.0.0
+date-released: 2026-11-21
+url: "https://github.com/aniket2040/GapFinder-AI"
+repository-code: "https://github.com/aniket2040/GapFinder-AI"
+abstract: >-
+  An open-source study diagnosis application that maps syllabus topics, generates cited
+  diagnostic quizzes from uploaded notes, identifies weak areas, and adapts revision plans
+  using PostgreSQL with pgvector, LangGraph, Google Gemini, FastAPI, and React.
+keywords:
+  - "retrieval-augmented-generation"
+  - "rag"
+  - "generative-ai"
+  - "google-gemini"
+  - "postgresql"
+  - "pgvector"
+  - "diagnostic-assessment"
+  - "fastapi"
+  - "react19"
+  - "edtech"
+  - "student-assistant"
+  - "quiz-generator"
+license: MIT

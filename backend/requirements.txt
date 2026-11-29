@@ -1,0 +1,33 @@
+# GapFinder AI backend dependencies
+
+# Web Framework & Server
+fastapi==0.141.1
+uvicorn[standard]==0.52.3
+python-multipart==0.0.32
+
+# Database
+sqlalchemy[asyncio]>=2.0,<2.1
+asyncpg>=0.30
+aiosqlite>=0.20
+pgvector>=0.3
+
+# Settings & Data Validation
+pydantic==2.13.4
+pydantic-settings==2.15.0
+email-validator>=2.0.0
+python-dotenv==1.2.2
+
+# Security & Authentication
+python-jose[cryptography]==3.5.0
+passlib[bcrypt]==1.7.4
+bcrypt==5.0.0
+
+# AI & RAG
+google-generativeai==0.8.6
+langgraph>=0.2
+langchain-core==1.5.5
+
+# Document Loaders & Extractors
+pymupdf==1.28.2
+docx2txt==0.9
+python-pptx==1.0.2

@@ -1,0 +1,4 @@
+# GapFinder AI - Main Requirements
+# Refer to backend/requirements.txt for backend specific dependencies
+
+-r backend/requirements.txt
