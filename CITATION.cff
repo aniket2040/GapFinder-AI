@@ -1,11 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this software or cite it in your work, please cite it using the metadata below."
 authors:
-  - family-names: "Mudhiraj"
-    given-names: "Nagaraju"
-    affiliation: "KLH University, Hyderabad"
-  - family-names: "Kumar"
-    given-names: "Aniket"
+  - family-names: "Aniket"
+    given-names: "Kumar"
+    affiliation: "Amity University, Raipur"
 title: "GapFinder AI: A Diagnostic Study Companion Powered by PostgreSQL pgvector and Grounded Gemini RAG"
 version: 1.0.0
 date-released: 2026-11-21
